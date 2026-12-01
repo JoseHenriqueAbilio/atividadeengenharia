@@ -1,0 +1,10 @@
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\AtividadeengenhariaApplication.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\controllers\AtributoController.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\controllers\TarefaController.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\dto\CriarTarefaRequest.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\models\Atributo.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\models\Tarefa.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\repositories\AtributoRepository.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\repositories\TarefaRepository.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\services\AtributoService.java
+C:\Users\Dan\Desktop\atividadeengenharia-feature-inclus-o-de-novos-testes\src\main\java\com\atividadeengenharia\atividadeengenharia\services\TarefaService.java
