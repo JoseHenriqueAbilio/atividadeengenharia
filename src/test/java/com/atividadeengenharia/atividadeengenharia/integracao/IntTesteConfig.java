@@ -1,4 +1,4 @@
-package integracao;
+package com.atividadeengenharia.atividadeengenharia.integracao;
 
 import com.atividadeengenharia.atividadeengenharia.repositories.AtributoRepository;
 import com.atividadeengenharia.atividadeengenharia.repositories.TarefaRepository;
