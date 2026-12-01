@@ -1,0 +1,361 @@
+:root {
+    --fundo: #f5f6f8;
+    --superficie: #ffffff;
+    --texto: #1c2430;
+    --texto-suave: #5b6676;
+    --borda: #d9dde4;
+    --destaque: #6d28d9;
+    --destaque-escuro: #5b21b6;
+    --destaque-suave: #f3eefc;
+    --ok: #1f7a4d;
+    --ok-fundo: #e3f4ea;
+    --alerta: #9a5b00;
+    --alerta-fundo: #fff1d6;
+    --erro: #b3261e;
+    --erro-fundo: #fde8e6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.5;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.05rem;
+    margin: 0 0 12px;
+}
+
+section {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.lista-secao {
+    margin-top: 16px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    font: inherit;
+    padding: 8px 10px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    background: #fff;
+    color: inherit;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+input[type="text"]:focus,
+textarea:focus,
+button:focus-visible,
+.painel input:focus-visible {
+    outline: 2px solid var(--destaque);
+    outline-offset: 1px;
+}
+
+button {
+    font: inherit;
+    font-weight: 600;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--destaque);
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover:not(:disabled) {
+    background: var(--destaque-escuro);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button.secundario {
+    background: var(--superficie);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    margin-top: 0;
+}
+
+button.secundario:hover:not(:disabled) {
+    background: var(--destaque-suave);
+}
+
+.campo {
+    margin-bottom: 12px;
+}
+
+.painel {
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    padding: 8px 10px;
+    max-height: 160px;
+    overflow-y: auto;
+    background: #fff;
+}
+
+.painel label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 400;
+    margin: 0;
+    padding: 4px 0;
+    cursor: pointer;
+}
+
+.vazio {
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+ul.tarefas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tarefa {
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.tarefa.concluida .conteudo {
+    text-decoration: line-through;
+    color: var(--texto-suave);
+}
+
+.conteudo {
+    margin: 0 0 8px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    font-size: 0.8rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+}
+
+.tag.prioridade {
+    background: var(--alerta-fundo);
+    border-color: var(--alerta-fundo);
+    color: var(--alerta);
+    font-weight: 600;
+}
+
+.tag.concluida {
+    background: var(--ok-fundo);
+    border-color: var(--ok-fundo);
+    color: var(--ok);
+    font-weight: 600;
+}
+
+nav.paginacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+nav.paginacao span {
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+}
+
+/* ---------- Filtros e ações ---------- */
+
+label.opcao {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 400;
+    margin: 0;
+    cursor: pointer;
+}
+
+.tarefa.prioritaria {
+    border-left: 4px solid var(--alerta);
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.acoes button {
+    margin-top: 0;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+}
+
+button.perigo {
+    color: var(--erro);
+}
+
+button.perigo:hover:not(:disabled) {
+    background: var(--erro-fundo);
+}
+
+/* ---------- Painéis recolhíveis ---------- */
+
+details.recolhivel > summary {
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 6px;
+    user-select: none;
+}
+
+details.recolhivel > summary:focus-visible {
+    outline: 2px solid var(--destaque);
+    outline-offset: 2px;
+}
+
+.contagem {
+    font-weight: 400;
+    color: var(--destaque);
+}
+
+input[type="checkbox"] {
+    accent-color: var(--destaque);
+}
+
+/* ---------- Topo e modais ---------- */
+
+.topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.topo-acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.topo-acoes button {
+    margin-top: 0;
+}
+
+dialog {
+    width: min(520px, calc(100vw - 32px));
+    padding: 0;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: var(--superficie);
+    color: var(--texto);
+    box-shadow: 0 12px 40px rgba(28, 20, 60, 0.25);
+}
+
+dialog::backdrop {
+    background: rgba(28, 20, 60, 0.5);
+}
+
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+
+.modal-conteudo {
+    padding: 20px;
+}
+
+.modal-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.modal-topo h2 {
+    margin: 0;
+}
+
+/* Botões de "x" (fechar modal e excluir atributo) */
+
+button.icone {
+    margin: 0;
+    padding: 0 8px;
+    font-size: 1.3rem;
+    line-height: 1.4;
+    background: none;
+    color: var(--texto-suave);
+}
+
+button.icone:hover:not(:disabled) {
+    background: var(--destaque-suave);
+    color: var(--destaque);
+}
+
+.atributo-linha {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.atributo-linha label {
+    flex: 1;
+}
+
+button.icone.excluir-atributo {
+    font-size: 1.1rem;
+}
+
+button.icone.excluir-atributo:hover:not(:disabled) {
+    background: var(--erro-fundo);
+    color: var(--erro);
+}
