@@ -1,0 +1,8 @@
+com\atividadeengenharia\atividadeengenharia\integracao\IntTesteConfig.class
+com\atividadeengenharia\atividadeengenharia\unidade\FinalizadasServiceTest.class
+com\atividadeengenharia\atividadeengenharia\unidade\TarefaServiceBuscaAtributosTest.class
+com\atividadeengenharia\atividadeengenharia\sistema\SystemTestBase.class
+com\atividadeengenharia\atividadeengenharia\sistema\CriarAtributoSistemaTest.class
+com\atividadeengenharia\atividadeengenharia\integracao\PesquisarPorAtributosIntegracaoTest.class
+com\atividadeengenharia\atividadeengenharia\unidade\ListarServiceTest.class
+com\atividadeengenharia\atividadeengenharia\unidade\AtributoServiceTest.class
