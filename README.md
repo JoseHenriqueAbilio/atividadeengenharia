@@ -3,6 +3,12 @@
 Aplicação web para organizar tarefas com **atributos** (etiquetas), **prioridade** e **filtros**.
 O back-end é uma API em Spring Boot e o front-end é uma página simples servida pela própria aplicação.
 
+# Membros da Equipe
+- José Henrique Abílio Lacerda
+- João Dantas Soares (jppgmx)
+- Millena Kelly
+- Danilo de Oliveira (MulekePro)
+
 ---
 
 ## O que a aplicação oferece
