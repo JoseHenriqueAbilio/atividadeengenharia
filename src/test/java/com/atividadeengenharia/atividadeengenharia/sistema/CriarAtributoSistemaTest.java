@@ -27,12 +27,10 @@ class CriarAtributoSistemaTest extends SystemTestBase {
         page.click("#btn-abrir-atributo");
         page.fill("#nome-atributo", "Trabalho");
         page.click("#form-atributo button[type=submit]");
-
-        // Espera a API responder: o toast só aparece depois que o atributo foi gravado
+        
         assertThat(page.locator(".toastify")).containsText("Atributo Trabalho criado!");
         assertThat(page.locator("#modal-atributo")).isVisible();
 
-        // Agora o atributo já está no banco
         Atributo trabalho = atributoRepository.findAll().get(0);
         criarTarefa("Tarefa com Trabalho", List.of(trabalho));
         criarTarefa("Tarefa sem atributo", List.of());
