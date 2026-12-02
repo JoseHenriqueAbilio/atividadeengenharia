@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tarefas</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <header class="topo">
+        <h1>Tarefas</h1>
+        <div class="topo-acoes">
+            <button type="button" class="secundario" id="btn-abrir-atributo">Novo atributo</button>
+            <button type="button" id="btn-abrir-tarefa">Nova tarefa</button>
+        </div>
+    </header>
+
+    <section class="lista-secao" aria-labelledby="titulo-filtros">
+        <h2 id="titulo-filtros">Filtrar tarefas</h2>
+        <div class="campo">
+            <label class="opcao" for="filtro-finalizadas">
+                <input type="checkbox" id="filtro-finalizadas">
+                Mostrar tarefas finalizadas
+            </label>
+        </div>
+        <div class="campo">
+            <details class="recolhivel">
+                <summary id="rotulo-filtro-atributos">Atributos (só tarefas que tenham todos os marcados) <span class="contagem" id="contagem-painel-filtro-atributos"></span></summary>
+                <div class="painel" id="painel-filtro-atributos" role="group" aria-labelledby="rotulo-filtro-atributos">
+                    <p class="vazio">Carregando atributos…</p>
+                </div>
+            </details>
+        </div>
+        <button type="button" class="secundario" id="btn-limpar-filtros">Limpar filtros</button>
+    </section>
+
+    <section class="lista-secao" aria-labelledby="titulo-lista">
+        <h2 id="titulo-lista">Lista de tarefas</h2>
+        <ul class="tarefas" id="lista-tarefas"></ul>
+        <nav class="paginacao" aria-label="Paginação">
+            <button type="button" class="secundario" id="btn-anterior">Anterior</button>
+            <span id="info-pagina"></span>
+            <button type="button" class="secundario" id="btn-proxima">Próxima</button>
+        </nav>
+    </section>
+</main>
+
+<dialog id="modal-atributo" aria-labelledby="titulo-atributo">
+    <div class="modal-conteudo">
+        <div class="modal-topo">
+            <h2 id="titulo-atributo">Novo atributo</h2>
+            <button type="button" class="icone fechar" aria-label="Fechar">&times;</button>
+        </div>
+        <form id="form-atributo">
+            <div class="campo">
+                <label for="nome-atributo">Nome</label>
+                <input type="text" id="nome-atributo" maxlength="60" required autofocus>
+            </div>
+            <button type="submit">Salvar atributo</button>
+        </form>
+    </div>
+</dialog>
+
+<dialog id="modal-tarefa" aria-labelledby="titulo-tarefa">
+    <div class="modal-conteudo">
+        <div class="modal-topo">
+            <h2 id="titulo-tarefa">Nova tarefa</h2>
+            <button type="button" class="icone fechar" aria-label="Fechar">&times;</button>
+        </div>
+        <form id="form-tarefa">
+            <div class="campo">
+                <label for="conteudo-tarefa">Conteúdo</label>
+                <textarea id="conteudo-tarefa" required autofocus></textarea>
+            </div>
+            <div class="campo">
+                <details class="recolhivel">
+                    <summary id="rotulo-atributos">Atributos <span class="contagem" id="contagem-painel-atributos"></span></summary>
+                    <div class="painel" id="painel-atributos" role="group" aria-labelledby="rotulo-atributos">
+                        <p class="vazio">Carregando atributos…</p>
+                    </div>
+                </details>
+            </div>
+            <button type="submit">Salvar tarefa</button>
+        </form>
+    </div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
